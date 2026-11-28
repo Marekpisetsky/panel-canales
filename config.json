@@ -22,46 +22,9 @@
       "horario": "Short diario: genera 14:00, estreno 18:00 · Largo mar/vie: genera 15:00, estreno 19:00 — hora de Nueva York"
     },
     {
-      "nombre": "Vector Cero",
-      "color": "#F5C400",
-      "youtube": "@{
-  "repo_panel": "Marekpisetsky/panel-canales",
-  "canales": [
-    {
-      "nombre": "Archivo Cero",
-      "color": "#3B82F6",
-      "cuenta_google": "codevamp001 (Principal)",
-      "proyecto_gcp": "robotshorts-515415",
-      "repo": "Marekpisetsky/archivo-cero",
-      "workflow": "diario.yml",
-      "youtube": "@ArchivoCeroDoc-h8z",
-      "horario": "Genera 14:00 (reintento 16:00) · Estreno 18:30 — hora de España · diario"
-    },
-    {
-      "nombre": "Clear Ledger",
-      "color": "#10B981",
-      "cuenta_google": "marekpisetskt@gmail.com",
-      "proyecto_gcp": "clearledger-515513",
-      "repo": "Marekpisetsky/clear-ledger",
-      "workflow": "programacion.yml",
-      "youtube": "@clearledgerfinanceus",
-      "horario": "Short diario: genera 14:00, estreno 18:00 · Largo mar/vie: genera 15:00, estreno 19:00 — hora de Nueva York"
-    },
-    {
       "nombre": "Alessandro",
       "color": "#F5C400",
       "youtube": "@AlessandroOficialDoc",
-      "repo": "vectorcero/vector-cero",
-      "workflow": "vector_cero.yml"
-    },
-    {
-      "nombre": "Canal 4",
-      "color": "#c792ea",
-      "proximamente": "Enero 2027"
-    }
-  ]
-}
-",
       "repo": "vectorcero/vector-cero",
       "workflow": "vector_cero.yml"
     },
