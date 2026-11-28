@@ -23,6 +23,7 @@ ESCRITORIO = RAIZ.parent
 CLIENTES = {  # nombre del canal en config.json → client secrets del robot (su proyecto de Google Cloud)
     "Archivo Cero": ESCRITORIO / "robot_videos" / "client_secrets.json",  # robotshorts-515415
     "Clear Ledger": ESCRITORIO / "clear_ledger" / "client_secret.json",   # clearledger-515513
+    "Alessandro": ESCRITORIO / "vector_cero" / "client_secret.json",     # vectorcero-515522
 }
 # youtube.readonly: hace que Google pregunte qué canal (personal o de marca) y permite comprobar el elegido
 SCOPES = ["https://www.googleapis.com/auth/yt-analytics.readonly", "https://www.googleapis.com/auth/youtube.readonly"]
@@ -43,7 +44,7 @@ def autorizar(nombre):
         canal = (pedir_json("https://www.googleapis.com/youtube/v3/channels?part=snippet&mine=true",
                             {"Authorization": f"Bearer {cred.token}"}).get("items") or [{}])[0]
         elegido = canal.get("snippet", {}).get("customUrl", "").lower()
-        if elegido and elegido in (HANDLES[nombre], "@" + HANDLES[nombre].lstrip("@")) or canal.get("id") == HANDLES[nombre]:
+        if elegido and elegido in (HANDLES[nombre], "@" + HANDLES[nombre].lstrip("@")) or canal.get("id", "").lower() == HANDLES[nombre]:
             return cred
         print(f"Has elegido {elegido or 'una cuenta sin canal'}, pero {nombre} es {HANDLES[nombre]}: vuelve a intentarlo "
               "y en «Elige una cuenta o una cuenta de marca» pulsa el canal correcto.")
