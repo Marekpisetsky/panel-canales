@@ -125,5 +125,22 @@
    "vistas": 2219,
    "retencion": 51
   }
+ },
+ "2026-12-01": {
+  "Archivo Cero": {
+   "suscriptores": 7,
+   "vistas": 4113,
+   "retencion": 59.8
+  },
+  "Clear Ledger": {
+   "suscriptores": 1,
+   "vistas": 133,
+   "retencion": 113.1
+  },
+  "Alessandro": {
+   "suscriptores": 5,
+   "vistas": 2632,
+   "retencion": 51.3
+  }
  }
 }
