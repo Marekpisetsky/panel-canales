@@ -326,17 +326,17 @@
  "2026-12-13": {
   "Archivo Cero": {
    "suscriptores": 12,
-   "vistas": 7962,
-   "retencion": 72.0
+   "vistas": 8139,
+   "retencion": 75.2
   },
   "Clear Ledger": {
-   "suscriptores": 2,
-   "vistas": 1488,
-   "retencion": 70.7
+   "suscriptores": 3,
+   "vistas": 1498,
+   "retencion": 96.9
   },
   "Alessandro": {
    "suscriptores": 20,
-   "vistas": 15315
+   "vistas": 15758
   }
  }
 }
