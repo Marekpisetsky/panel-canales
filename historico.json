@@ -502,17 +502,17 @@
  "2026-12-24": {
   "Archivo Cero": {
    "suscriptores": 15,
-   "vistas": 12832,
-   "retencion": 75.2
+   "vistas": 12999,
+   "retencion": 75.4
   },
   "Clear Ledger": {
    "suscriptores": 3,
-   "vistas": 1945,
-   "retencion": 95.5
+   "vistas": 1948,
+   "retencion": 96.2
   },
   "Alessandro": {
    "suscriptores": 20,
-   "vistas": 16218
+   "vistas": 16219
   }
  }
 }
